@@ -9,9 +9,8 @@
 ## 最近更新
 
 - **2026-12** · [ResumeSelf](https://github.com/xiaobuqiao710-cmd/resumeself) 更新了行动中心、投递进度和求职助手，可[用示例数据体验](https://resumeself.vercel.app/?demo=1#/workspace)。
-- **2026-12** · 新增[多智能体协作手记](./notes/multi-agent-collaboration.md)，重点记录 DSH Go 蜂巢、Orca 和 DS Bot 的选用经验。
+- **2026-12** · 把马克一号、法律检索工作流和使用手记整理进[多智能体协作](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration)，写了[两组离线实验](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration/tree/main/experiments)和 [Personal Agent 使用笔记](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration/blob/main/notes/personal-agent.md)。
 - **2026-12** · [buyi](https://github.com/xiaobuqiao710-cmd/buyi) 更新为《从 B-612 出发》，加入四段可互动的原著场景。
-- **2026-10** · [马克一号](https://github.com/xiaobuqiao710-cmd/mark-one) 公开源码，把长任务交给独立执行会话，支持看板追踪进度。
 
 ---
 
@@ -30,33 +29,19 @@
 
 ## 项目
 
-### 🐝 [多智能体协作手记](./notes/multi-agent-collaboration.md) — 蜂巢、工作树与常驻 Bot
+### [多智能体协作](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration)
 
-从本机开发出发，比较 DSH Go 蜂巢的跨设备协作、Orca 的 Git 工作树，以及 DS Bot 的常驻分工。用 `resumeself` 的状态联动和 `mark-one` 的工单设计举例，记录并行验证的收益，以及上下文、消息、环境和验收带来的开销。我的默认做法是**一个主执行者，按需加一个独立复核者**。
+**多一个 Agent，能发现哪一个原本会漏掉的错误？**
 
-### ⚖️ [legal-agent](https://github.com/xiaobuqiao710-cmd/legal-agent) — 四智能体法律检索工作流
+在离线模拟中，我给 [Mark One](https://github.com/xiaobuqiao710-cmd/mark-one) 一张没有报告文件的工单，执行者回报完成后，看板照样显示 `ready`。我又删掉 [legal-agent](https://github.com/xiaobuqiao710-cmd/legal-agent) 法律初稿中的一节，质检要求重写。换成保留全部引用、把第一节结论写反，它却放行了。
 
-把「检索 → 分析 → 写作 → 质检」拆成四个职责单一的 Agent，用结构化消息协议串起来，
-每一步产出在进入下一步之前都必须通过门禁校验；质检 Agent 拥有否决权，
-它的否决会打回上一环节而不是直接透传给用户。
+我更愿意把接下来的时间花在交付验收和法律复核上。两个项目的代码版本、复现脚本和手记都放在总仓库里。
 
-- **结构化消息协议**：每条检索材料都要附上定位信息和原文摘录，分析环节按材料 ID 引用
-- **每步门禁**：分析引用不存在的材料 ID、文书漏写争点，都会在进入下一步前失败
-- **对抗式审计层**（借鉴 [sanjiu-core](https://github.com/silvrblt/sanjiu-core) 三审九方）：承办与对抗异席位强制杜绝自审、对抗轮次硬计数熔断、审计必须给出可执行修订方案
-- **引注核验器**：LLM 只做引用抽取，判断完全确定性；编造条号会被标出并列出该法已知条号，退出码 1 可接 CI
-- **预设即流程**：agent 的 persona 把「先落地北大法宝检索、再按六阶段走」写死，技能路由（分析 / 引证核验）由预设强制触发，不依赖使用者记得叫它
-- 52 项测试全绿：其中 9 项是专门「注入错误输入」验证门禁会拦人，另有 14 项断言的是其它拒绝路径（熔断、打回、席位违规）
+[复现实验](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration/tree/main/experiments) · [和现成工具的对照](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration/blob/main/notes/assessment.md) · [DSH Go、Orca 与 DS Bot](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration/blob/main/notes/multi-agent-collaboration.md)
 
-`Node.js` · `多智能体编排` · `结构化消息协议` · `MIT`
+### [Personal Agent · 从 dot 说起](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration/blob/main/notes/personal-agent.md)
 
-### 🤖 [mark-one](https://github.com/xiaobuqiao710-cmd/mark-one) — 马克一号
-
-运行在 DeepSeek Harness 上的智能体工单系统。常驻路由器把长任务拆成工单，每张工单交给独立会话执行。路由器和执行器通过工单目录共享计划、来源、报告和状态文件。
-
-- **进度可查**：看板可查看工单状态和中间产物，也能给执行器追加指令。
-- **执行可控**：Watchdog 巡检进度，工单并发和自动续推轮次都有上限。
-
-`DeepSeek Harness` · `JavaScript` · `智能体编排`
+用过 dot 以后，我越来越看好能替人持续跟进一件事的个人助手。最想弄清的是，当我只改了一半安排，它能不能保留有效的部分，放下已经作废的部分，在我取消之后停下来。手记里放了一组可以分三轮试的读书会例子。
 
 ### 🎓 [ResumeSelf](https://github.com/xiaobuqiao710-cmd/resumeself) — 求职工作台
 

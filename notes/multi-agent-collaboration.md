@@ -1,5 +1,7 @@
 # 多智能体协作手记
 
+> 后续更新放在[多智能体协作总项目](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration)。这里保留原文，方便从旧链接阅读。另见[工单与法律复核实验](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration/tree/main/experiments)和 [Personal Agent 使用笔记](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration/blob/main/notes/personal-agent.md)。
+
 在本机开发时，我用 Orca 管理并行工作区，用 DSH Go 探索手机和电脑之间的协作，也用 DS Bot 保留长期角色。用下来，我会先判断任务能否拆开做，以及交回来的结果能否逐项查证，再决定要不要多开会话。
 
 | 工具 | 我会在什么时候选它 | 需要额外管理什么 |
