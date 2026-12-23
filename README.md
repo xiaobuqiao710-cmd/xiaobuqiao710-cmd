@@ -8,6 +8,7 @@
 
 ## 最近更新
 
+- **2026-12** · 新增[多智能体协作手记](./notes/multi-agent-collaboration.md)，重点记录 DSH Go 蜂巢、Orca 和 DS Bot 的选用经验。
 - **2026-12** · [buyi](https://github.com/xiaobuqiao710-cmd/buyi) 更新为《从 B-612 出发》，加入四段可互动的原著场景。
 - **2026-10** · [马克一号](https://github.com/xiaobuqiao710-cmd/mark-one) 公开源码，把长任务交给独立执行会话，支持看板追踪进度。
 
@@ -27,6 +28,10 @@
 ---
 
 ## 项目
+
+### 🐝 [多智能体协作手记](./notes/multi-agent-collaboration.md) — 蜂巢、工作树与常驻 Bot
+
+从本机开发出发，比较 DSH Go 蜂巢的跨设备协作、Orca 的 Git 工作树，以及 DS Bot 的常驻分工。用 `resumeself` 的状态联动和 `mark-one` 的工单设计举例，记录并行验证的收益，以及上下文、消息、环境和验收带来的开销。我的默认做法是**一个主执行者，按需加一个独立复核者**。
 
 ### ⚖️ [legal-agent](https://github.com/xiaobuqiao710-cmd/legal-agent) — 四智能体法律检索工作流
 
