@@ -9,35 +9,30 @@
 ## 最近更新
 
 - **2026-12** · [ResumeSelf](https://github.com/xiaobuqiao710-cmd/resumeself) 更新了行动中心、投递进度和求职助手，可[用示例数据体验](https://resumeself.vercel.app/?demo=1#/workspace)。
-- **2026-12** · 把马克一号、法律检索工作流和使用手记整理进[多智能体协作](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration)，写了[两组离线实验](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration/tree/main/experiments)和 [Personal Agent 使用笔记](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration/blob/main/notes/personal-agent.md)。
+- **2026-12** · 把法律检索实验整理成 [legal-agent 复核 Skill](https://github.com/xiaobuqiao710-cmd/legal-agent)，写下[我为什么看好 Superagent](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration/blob/main/notes/superagent.md)。
 - **2026-12** · [buyi](https://github.com/xiaobuqiao710-cmd/buyi) 更新为《从 B-612 出发》，加入四段可互动的原著场景。
 
 ---
 
 ## 我在做什么
 
-一句话：**把法律工作里"没人复核"的环节，做成机器能复核的环节。**
+做检索、写法律意见时，我特别在意两件事。委托人问的问题，有没有一项没答？写进结论的话，原文到底能不能支持？
 
-律所实习里最高频的三件事是检索、写法律意见、核对引用。它们的痛点是同一个：
-单次产出没人交叉复核，而人工复核的成本又高到实务中常常省掉。
-更麻烦的是，法律 AI 最不可接受的失败模式恰好发生在没人核对的地方 ——
-**编造法条**与**漏掉核心争点**。
+## 项目与手记
 
-法律检索工作流把材料来源、争点覆盖和引注核验写进流程，让每一步产出都能追溯和校验。
+### [legal-agent · 法律复核 Skill](https://github.com/xiaobuqiao710-cmd/legal-agent)
 
----
+我试着在法律初稿里删掉一节，原来的质检要求重写。保留章节和引注，只把结论改成相反的意思，它却放行了。
 
-## 项目
+现在我把这套方法做成了一个 Skill。它从争点清单查到草稿，再从成稿回到原始依据。脚本标出两稿的差异，复核时还得问一句，如果两版都写错了呢？
 
-### [多智能体协作](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration)
+[看同稿对照](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration/tree/main/experiments) · [看一份复核示范](https://github.com/xiaobuqiao710-cmd/legal-agent/blob/main/skills/legal-agent/references/review.md)
 
-**多一个 Agent，能发现哪一个原本会漏掉的错误？**
+### [Superagent · 为什么我停掉了一个插件，却更看好这个方向](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration/blob/main/notes/superagent.md)
 
-在离线模拟中，我给 [Mark One](https://github.com/xiaobuqiao710-cmd/mark-one) 一张没有报告文件的工单，执行者回报完成后，看板照样显示 `ready`。我又删掉 [legal-agent](https://github.com/xiaobuqiao710-cmd/legal-agent) 法律初稿中的一节，质检要求重写。换成保留全部引用、把第一节结论写反，它却放行了。
+连续两周的任务用了同一个标题，第二周的目录里读到了第一周的报告。这次经历让我更关心，交出去几天的事，助手能否认出哪份材料已经过期，又能否在需要我判断的时候停下来。
 
-我更愿意把接下来的时间花在交付验收和法律复核上。两个项目的代码版本、复现脚本和手记都放在总仓库里。
-
-[复现实验](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration/tree/main/experiments) · [和现成工具的对照](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration/blob/main/notes/assessment.md) · [DSH Go、Orca 与 DS Bot](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration/blob/main/notes/multi-agent-collaboration.md)
+[多智能体协作](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration) · [现成工具的对照](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration/blob/main/notes/assessment.md) · [DSH Go、Orca 与 DS Bot](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration/blob/main/notes/multi-agent-collaboration.md)
 
 ### [Personal Agent 手记 · dot、Muse 与 Grok Bot](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration/blob/main/notes/personal-agent.md)
 
