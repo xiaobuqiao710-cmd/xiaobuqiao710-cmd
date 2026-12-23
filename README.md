@@ -39,9 +39,9 @@
 
 [复现实验](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration/tree/main/experiments) · [和现成工具的对照](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration/blob/main/notes/assessment.md) · [DSH Go、Orca 与 DS Bot](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration/blob/main/notes/multi-agent-collaboration.md)
 
-### [Personal Agent · 从 dot 说起](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration/blob/main/notes/personal-agent.md)
+### [Personal Agent 手记 · dot、Muse 与 Grok Bot](https://github.com/xiaobuqiao710-cmd/multi-agent-collaboration/blob/main/notes/personal-agent.md)
 
-用过 dot 以后，我越来越看好能替人持续跟进一件事的个人助手。最想弄清的是，当我只改了一半安排，它能不能保留有效的部分，放下已经作废的部分，在我取消之后停下来。手记里放了一组可以分三轮试的读书会例子。
+用过 dot 以后，我越来越看好能替人持续跟进一件事的个人助手。dot 的进度回看、Muse 的长期计划、Grok Bot 的群内分工，都让我想到同一个问题。事情交出去几天，中途又改了安排，我还得花多少时间盯进度、传话和纠错？手记里用一场读书会把这个问题拆成了三轮练习。
 
 ### 🎓 [ResumeSelf](https://github.com/xiaobuqiao710-cmd/resumeself) — 求职工作台
 
