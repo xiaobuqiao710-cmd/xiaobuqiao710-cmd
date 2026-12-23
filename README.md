@@ -8,6 +8,7 @@
 
 ## 最近更新
 
+- **2026-12** · [ResumeSelf](https://github.com/xiaobuqiao710-cmd/resumeself) 更新了行动中心、投递进度和求职助手，可[用示例数据体验](https://resumeself.vercel.app/?demo=1#/workspace)。
 - **2026-12** · 新增[多智能体协作手记](./notes/multi-agent-collaboration.md)，重点记录 DSH Go 蜂巢、Orca 和 DS Bot 的选用经验。
 - **2026-12** · [buyi](https://github.com/xiaobuqiao710-cmd/buyi) 更新为《从 B-612 出发》，加入四段可互动的原著场景。
 - **2026-10** · [马克一号](https://github.com/xiaobuqiao710-cmd/mark-one) 公开源码，把长任务交给独立执行会话，支持看板追踪进度。
@@ -57,17 +58,15 @@
 
 `DeepSeek Harness` · `JavaScript` · `智能体编排`
 
-### 🎓 [resumeself](https://github.com/xiaobuqiao710-cmd/resumeself) — 秋招网申辅助中心
+### 🎓 [ResumeSelf](https://github.com/xiaobuqiao710-cmd/resumeself) — 求职工作台
 
-面向求职者的个人求职进程管理中心：岗位追踪、投递看板、截止提醒、网申资料库、
-简历导出、面试复盘、Offer 对比。
+把招聘公告放进行动中心，保留不同来源的截止日期，核实后再加入岗位库。今日总览汇集近期截止和跟进事项，投递记录按类别查看，日历集中展示笔试、面试和 Offer 安排。
 
-核心不是某个板块，而是**对账** —— 投递状态一变，岗位卡、截止提醒、日历事件同步更新。
-联动只有一个出口，所有入口都走它；否则岗位卡会永远停在旧状态，这正是早期版本的真实毛病。
+早期版本里，投递之后，岗位卡仍可能提醒申请。我把状态联动集中到同一套对账逻辑里。现在通过本地邮件桥识别的通知，也可以逐条核对岗位、日期和阶段后再更新进度。
 
-数据存在**你自己的账号**里，AI 能力用**你自己的 API Key**。
+求职助手可接入 DeepSeek 或 OpenAI，支持查证公告、准备面试和续接中断的任务。可以按对话选择工具权限，查看历史上下文用量估算。
 
-[访问秋招中心](https://resumeself.vercel.app/)
+[打开工作台](https://resumeself.vercel.app/) · [预览今日总览](https://resumeself.vercel.app/?demo=1#/dashboard)
 
 `Vite 5` · `React 18` · `TypeScript` · `Supabase (Auth + RLS)` · `PWA` · `MIT`
 
